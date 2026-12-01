@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T23:23:09.207740+00:00",
+  "fetched_at": "2026-12-01T23:29:10.077221+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -12,16 +12,6 @@
       "net": "2026-12-02T11:55:00Z"
     },
     {
-      "mission": "NROL-132",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Thu Dec 03 2026",
-      "time": "12:16 PM PST",
-      "status": "Go",
-      "net": "2026-12-03T20:16:00Z"
-    },
-    {
       "mission": "CHORUS",
       "rocket": "Falcon 9 Block 5",
       "site": "Cape Canaveral SFS, FL, USA",
@@ -30,6 +20,16 @@
       "time": "04:55 AM PST",
       "status": "Go",
       "net": "2026-12-04T12:55:00Z"
+    },
+    {
+      "mission": "NROL-132",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Fri Dec 04 2026",
+      "time": "12:02 PM PST",
+      "status": "Go",
+      "net": "2026-12-04T20:02:00Z"
     },
     {
       "mission": "OneWeb 21",
