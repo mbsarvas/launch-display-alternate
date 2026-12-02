@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-02T20:55:19.265898+00:00",
+  "fetched_at": "2026-12-02T21:01:21.010752+00:00",
   "launches": [
-    {
-      "mission": "16 x Rassvet-3",
-      "rocket": "Soyuz 2.1b",
-      "site": "Plesetsk Cosmodrome, Russian Federation",
-      "country": "Russia",
-      "date": "Wed Dec 02 2026",
-      "time": "01:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-02T21:00:00Z"
-    },
     {
       "mission": "CHORUS",
       "rocket": "Falcon 9 Block 5",
