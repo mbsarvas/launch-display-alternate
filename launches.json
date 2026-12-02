@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T01:48:13.933549+00:00",
+  "fetched_at": "2026-12-02T01:54:15.127057+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -186,6 +186,16 @@
       "rocket": "HASTE",
       "site": "Wallops Flight Facility, Virginia, USA",
       "country": "United States",
+      "date": "Wed Dec 30 2026",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-31T00:00:00Z"
+    },
+    {
+      "mission": "Demo Flight",
+      "rocket": "Hyperbola-3",
+      "site": "Wenchang Space Launch Site, People's Republic of China",
+      "country": "China",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
       "status": "TBD",
