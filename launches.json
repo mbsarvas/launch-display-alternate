@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T17:16:35.287727+00:00",
+  "fetched_at": "2026-12-03T17:22:37.282664+00:00",
   "launches": [
     {
       "mission": "CHORUS",
@@ -47,9 +47,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Thu Dec 10 2026",
-      "time": "05:50 AM PST",
-      "status": "TBD",
-      "net": "2026-12-10T13:50:00Z"
+      "time": "06:01 AM PST",
+      "status": "Go",
+      "net": "2026-12-10T14:01:00Z"
     },
     {
       "mission": "USSF-xxx (\"TH-4\")",
