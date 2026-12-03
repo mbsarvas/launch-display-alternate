@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T18:53:01.746376+00:00",
+  "fetched_at": "2026-12-03T18:59:02.770822+00:00",
   "launches": [
     {
       "mission": "CHORUS",
@@ -27,9 +27,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sun Dec 06 2026",
-      "time": "07:44 AM PST",
-      "status": "TBD",
-      "net": "2026-12-06T15:44:00Z"
+      "time": "07:54 AM PST",
+      "status": "Go",
+      "net": "2026-12-06T15:54:00Z"
     },
     {
       "mission": "SatNet LEO Group TBD?",
