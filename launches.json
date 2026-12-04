@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T12:28:53.285113+00:00",
+  "fetched_at": "2026-12-04T12:34:54.401023+00:00",
   "launches": [
     {
       "mission": "CHORUS",
@@ -17,9 +17,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Fri Dec 04 2026",
-      "time": "12:02 PM PST",
+      "time": "12:17 PM PST",
       "status": "Go",
-      "net": "2026-12-04T20:02:00Z"
+      "net": "2026-12-04T20:17:56Z"
     },
     {
       "mission": "OneWeb 21",
