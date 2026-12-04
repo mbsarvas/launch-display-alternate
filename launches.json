@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T20:14:20.550289+00:00",
+  "fetched_at": "2026-12-04T20:20:22.349226+00:00",
   "launches": [
     {
       "mission": "NROL-132",
@@ -16,10 +16,10 @@
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
-      "date": "Sun Dec 06 2026",
-      "time": "07:54 AM PST",
+      "date": "Mon Dec 07 2026",
+      "time": "07:50 AM PST",
       "status": "Go",
-      "net": "2026-12-06T15:54:00Z"
+      "net": "2026-12-07T15:50:00Z"
     },
     {
       "mission": "Unknown Payload",
