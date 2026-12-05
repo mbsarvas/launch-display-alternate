@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T18:15:48.268970+00:00",
+  "fetched_at": "2026-12-05T18:21:49.837407+00:00",
   "launches": [
     {
       "mission": "NROL-132",
@@ -7,9 +7,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sat Dec 05 2026",
-      "time": "11:48 AM PST",
+      "time": "01:01 PM PST",
       "status": "Go",
-      "net": "2026-12-05T19:48:00Z"
+      "net": "2026-12-05T21:01:00Z"
     },
     {
       "mission": "OneWeb 21",
