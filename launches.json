@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-05T20:58:38.358058+00:00",
+  "fetched_at": "2026-12-05T21:04:38.769998+00:00",
   "launches": [
-    {
-      "mission": "NROL-132",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sat Dec 05 2026",
-      "time": "01:00 PM PST",
-      "status": "Go",
-      "net": "2026-12-05T21:00:00Z"
-    },
     {
       "mission": "OneWeb 21",
       "rocket": "Falcon 9 Block 5",
