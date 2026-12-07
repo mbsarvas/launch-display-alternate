@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T20:51:14.497005+00:00",
+  "fetched_at": "2026-12-07T20:57:15.934725+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -30,6 +30,16 @@
       "time": "07:10 PM PST",
       "status": "Go",
       "net": "2026-12-11T03:10:00Z"
+    },
+    {
+      "mission": "BlackSky Gen-3 6",
+      "rocket": "Electron",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "country": "New Zealand",
+      "date": "Thu Dec 10 2026",
+      "time": "10:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-11T06:00:00Z"
     },
     {
       "mission": "USSF-321",
@@ -146,16 +156,6 @@
       "rocket": "Gravity-2",
       "site": "Haiyang Oriental Spaceport",
       "country": "China",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
-      "mission": "BlackSky Gen-3 6",
-      "rocket": "Electron",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "country": "New Zealand",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
       "status": "TBD",
