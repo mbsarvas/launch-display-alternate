@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-07T15:49:55.953975+00:00",
+  "fetched_at": "2026-12-07T15:55:56.338890+00:00",
   "launches": [
-    {
-      "mission": "OneWeb 21",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Mon Dec 07 2026",
-      "time": "07:50 AM PST",
-      "status": "Go",
-      "net": "2026-12-07T15:50:00Z"
-    },
     {
       "mission": "Unknown Payload",
       "rocket": "Long March 4B",
