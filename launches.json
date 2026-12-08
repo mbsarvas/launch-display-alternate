@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T23:53:22.252922+00:00",
+  "fetched_at": "2026-12-08T23:59:24.480556+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -17,9 +17,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Thu Dec 10 2026",
-      "time": "06:01 AM PST",
+      "time": "06:00 AM PST",
       "status": "Go",
-      "net": "2026-12-10T14:01:00Z"
+      "net": "2026-12-10T14:00:00Z"
     },
     {
       "mission": "Unknown Payload",
