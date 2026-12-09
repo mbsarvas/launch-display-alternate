@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T15:40:49.178969+00:00",
+  "fetched_at": "2026-12-09T15:46:50.457476+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -62,6 +62,16 @@
       "net": "2026-12-14T07:25:00Z"
     },
     {
+      "mission": "Blizzard",
+      "rocket": "HASTE",
+      "site": "Wallops Flight Facility, Virginia, USA",
+      "country": "United States",
+      "date": "Mon Dec 14 2026",
+      "time": "09:30 AM PST",
+      "status": "Go",
+      "net": "2026-12-14T17:30:00Z"
+    },
+    {
       "mission": "USSF-xxx (\"R-8\")",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -103,16 +113,6 @@
     },
     {
       "mission": "Leidos-4",
-      "rocket": "HASTE",
-      "site": "Wallops Flight Facility, Virginia, USA",
-      "country": "United States",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
-      "mission": "Leidos-3",
       "rocket": "HASTE",
       "site": "Wallops Flight Facility, Virginia, USA",
       "country": "United States",
