@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-09T23:20:15.149137+00:00",
+  "fetched_at": "2026-12-09T23:26:16.966877+00:00",
   "launches": [
-    {
-      "mission": "Unknown Payload",
-      "rocket": "Long March 4B",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "country": "China",
-      "date": "Wed Dec 09 2026",
-      "time": "03:25 PM PST",
-      "status": "Go",
-      "net": "2026-12-09T23:25:00Z"
-    },
     {
       "mission": "NROL-53",
       "rocket": "Falcon 9 Block 5",
