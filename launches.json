@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T13:08:27.616169+00:00",
+  "fetched_at": "2026-12-10T13:14:29.000385+00:00",
   "launches": [
     {
       "mission": "NROL-53",
@@ -20,6 +20,16 @@
       "time": "07:10 PM PST",
       "status": "Go",
       "net": "2026-12-11T03:10:00Z"
+    },
+    {
+      "mission": "Kosmos (Unknown Payload)",
+      "rocket": "Angara 1.2",
+      "site": "Plesetsk Cosmodrome, Russian Federation",
+      "country": "Russia",
+      "date": "Thu Dec 10 2026",
+      "time": "10:00 PM PST",
+      "status": "Go",
+      "net": "2026-12-11T06:00:00Z"
     },
     {
       "mission": "BlackSky Gen-3 6",
@@ -175,16 +185,6 @@
       "mission": "SDA Tranche 1 Transport Layer D",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
-      "mission": "USSF-31",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Cape Canaveral SFS, FL, USA",
       "country": "United States",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
