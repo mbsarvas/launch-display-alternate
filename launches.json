@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T13:26:31.653711+00:00",
+  "fetched_at": "2026-12-10T13:32:33.039076+00:00",
   "launches": [
     {
       "mission": "NROL-53",
@@ -72,6 +72,16 @@
       "net": "2026-12-14T17:30:00Z"
     },
     {
+      "mission": "Unknown Payload",
+      "rocket": "Kinetica 1",
+      "site": "Haiyang Oriental Spaceport",
+      "country": "China",
+      "date": "Mon Dec 14 2026",
+      "time": "07:15 PM PST",
+      "status": "Go",
+      "net": "2026-12-15T03:15:00Z"
+    },
+    {
       "mission": "USSF-xxx (\"R-8\")",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -80,16 +90,6 @@
       "time": "06:35 PM PST",
       "status": "TBD",
       "net": "2026-12-16T02:35:00Z"
-    },
-    {
-      "mission": "Unknown Payload",
-      "rocket": "Smart Dragon 3",
-      "site": "Haiyang Oriental Spaceport",
-      "country": "China",
-      "date": "Wed Dec 16 2026",
-      "time": "06:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-17T02:00:00Z"
     },
     {
       "mission": "Metop-SG B1",
