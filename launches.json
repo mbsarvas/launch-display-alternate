@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T14:57:42.995911+00:00",
+  "fetched_at": "2026-12-10T15:03:44.562684+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -102,16 +102,6 @@
       "net": "2026-12-18T00:36:00Z"
     },
     {
-      "mission": "Starlink Group 15-21",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Fri Dec 18 2026",
-      "time": "01:14 PM PST",
-      "status": "Go",
-      "net": "2026-12-18T21:14:00Z"
-    },
-    {
       "mission": "Amazon Leo (LF-04)",
       "rocket": "Falcon 9 Block 5",
       "site": "Cape Canaveral SFS, FL, USA",
@@ -120,6 +110,16 @@
       "time": "12:53 AM PST",
       "status": "Go",
       "net": "2026-12-19T08:53:00Z"
+    },
+    {
+      "mission": "Starlink Group 15-21",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Dec 19 2026",
+      "time": "08:35 AM PST",
+      "status": "Go",
+      "net": "2026-12-19T16:35:00Z"
     },
     {
       "mission": "SatNet LEO Group TBD?",
@@ -138,7 +138,7 @@
       "country": "United States",
       "date": "Mon Dec 21 2026",
       "time": "04:00 PM PST",
-      "status": "Go",
+      "status": "TBD",
       "net": "2026-12-22T00:00:00Z"
     },
     {
