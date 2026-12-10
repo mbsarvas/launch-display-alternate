@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T21:42:06.410882+00:00",
+  "fetched_at": "2026-12-10T21:48:07.553402+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -22,16 +22,6 @@
       "net": "2026-12-11T06:00:00Z"
     },
     {
-      "mission": "BlackSky Gen-3 6",
-      "rocket": "Electron",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "country": "New Zealand",
-      "date": "Fri Dec 11 2026",
-      "time": "05:15 AM PST",
-      "status": "Go",
-      "net": "2026-12-11T13:15:00Z"
-    },
-    {
       "mission": "NROL-53",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -40,6 +30,16 @@
       "time": "06:00 AM PST",
       "status": "Go",
       "net": "2026-12-11T14:00:00Z"
+    },
+    {
+      "mission": "BlackSky Gen-3 6",
+      "rocket": "Electron",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "country": "New Zealand",
+      "date": "Sat Dec 12 2026",
+      "time": "04:45 AM PST",
+      "status": "Go",
+      "net": "2026-12-12T12:45:00Z"
     },
     {
       "mission": "USSF-321",
