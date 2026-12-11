@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-11T03:08:34.829105+00:00",
+  "fetched_at": "2026-12-11T03:14:40.161088+00:00",
   "launches": [
-    {
-      "mission": "Unknown Payload",
-      "rocket": "Long March 4B",
-      "site": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "country": "China",
-      "date": "Thu Dec 10 2026",
-      "time": "07:10 PM PST",
-      "status": "Go",
-      "net": "2026-12-11T03:10:00Z"
-    },
     {
       "mission": "Kosmos (Unknown Payload)",
       "rocket": "Angara 1.2",
