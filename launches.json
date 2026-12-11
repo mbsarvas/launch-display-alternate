@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-11T20:03:16.566673+00:00",
+  "fetched_at": "2026-12-11T20:09:16.966957+00:00",
   "launches": [
     {
       "mission": "BlackSky Gen-3 6",
       "rocket": "Electron",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "country": "New Zealand",
-      "date": "Sat Dec 12 2026",
-      "time": "04:45 AM PST",
+      "date": "Sun Dec 13 2026",
+      "time": "04:15 AM PST",
       "status": "Go",
-      "net": "2026-12-12T12:45:00Z"
+      "net": "2026-12-13T12:15:00Z"
     },
     {
       "mission": "USSF-321",
