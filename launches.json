@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-11T05:57:39.476944+00:00",
+  "fetched_at": "2026-12-11T06:03:42.022358+00:00",
   "launches": [
-    {
-      "mission": "Kosmos (Unknown Payload)",
-      "rocket": "Angara 1.2",
-      "site": "Plesetsk Cosmodrome, Russian Federation",
-      "country": "Russia",
-      "date": "Thu Dec 10 2026",
-      "time": "10:00 PM PST",
-      "status": "Go",
-      "net": "2026-12-11T06:00:00Z"
-    },
     {
       "mission": "NROL-53",
       "rocket": "Falcon 9 Block 5",
