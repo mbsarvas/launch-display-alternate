@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T17:57:12.224550+00:00",
+  "fetched_at": "2026-12-12T18:03:16.671137+00:00",
   "launches": [
     {
       "mission": "BlackSky Gen-3 6",
@@ -142,16 +142,6 @@
       "net": "2026-12-31T00:00:00Z"
     },
     {
-      "mission": "T1H-1",
-      "rocket": "Themis Demonstrator",
-      "site": "Esrange Space Center",
-      "country": "Sweden",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
       "mission": "SDA Tranche 1 Transport Layer D",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -196,6 +186,16 @@
       "rocket": "Electron",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "country": "New Zealand",
+      "date": "Wed Dec 30 2026",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-31T00:00:00Z"
+    },
+    {
+      "mission": "Leidos-5",
+      "rocket": "HASTE",
+      "site": "Wallops Flight Facility, Virginia, USA",
+      "country": "United States",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
       "status": "TBD",
