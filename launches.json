@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T05:19:42.748498+00:00",
+  "fetched_at": "2026-12-12T05:25:44.633703+00:00",
   "launches": [
     {
       "mission": "BlackSky Gen-3 6",
@@ -52,13 +52,13 @@
       "net": "2026-12-15T03:15:00Z"
     },
     {
-      "mission": "USSF-xxx (\"R-8\")",
+      "mission": "USSF-491",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Wed Dec 16 2026",
       "time": "06:21 PM PST",
-      "status": "TBD",
+      "status": "Go",
       "net": "2026-12-17T02:21:00Z"
     },
     {
