@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T12:33:51.284179+00:00",
+  "fetched_at": "2026-12-13T12:39:52.751398+00:00",
   "launches": [
     {
       "mission": "USSF-321",
@@ -22,6 +22,16 @@
       "net": "2026-12-14T07:25:00Z"
     },
     {
+      "mission": "BlackSky Gen-3 6",
+      "rocket": "Electron",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "country": "New Zealand",
+      "date": "Mon Dec 14 2026",
+      "time": "04:00 AM PST",
+      "status": "Go",
+      "net": "2026-12-14T12:00:00Z"
+    },
+    {
       "mission": "Blizzard",
       "rocket": "HASTE",
       "site": "Wallops Flight Facility, Virginia, USA",
@@ -40,16 +50,6 @@
       "time": "07:15 PM PST",
       "status": "Go",
       "net": "2026-12-15T03:15:00Z"
-    },
-    {
-      "mission": "BlackSky Gen-3 6",
-      "rocket": "Electron",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "country": "New Zealand",
-      "date": "Tue Dec 15 2026",
-      "time": "04:00 AM PST",
-      "status": "Go",
-      "net": "2026-12-15T12:00:00Z"
     },
     {
       "mission": "USSF-491",
