@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-14T19:25:19.022047+00:00",
+  "fetched_at": "2026-12-14T19:31:20.363454+00:00",
   "launches": [
-    {
-      "mission": "Blizzard",
-      "rocket": "HASTE",
-      "site": "Wallops Flight Facility, Virginia, USA",
-      "country": "United States",
-      "date": "Tue Dec 15 2026",
-      "time": "09:30 AM PST",
-      "status": "Go",
-      "net": "2026-12-15T17:30:00Z"
-    },
     {
       "mission": "Unknown Payload",
       "rocket": "Kinetica 1",
@@ -20,6 +10,16 @@
       "time": "07:15 PM PST",
       "status": "Go",
       "net": "2026-12-16T03:15:00Z"
+    },
+    {
+      "mission": "Blizzard",
+      "rocket": "HASTE",
+      "site": "Wallops Flight Facility, Virginia, USA",
+      "country": "United States",
+      "date": "Wed Dec 16 2026",
+      "time": "09:30 AM PST",
+      "status": "Go",
+      "net": "2026-12-16T17:30:00Z"
     },
     {
       "mission": "USSF-491",
