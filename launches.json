@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T02:46:20.384205+00:00",
+  "fetched_at": "2026-12-14T02:52:23.046773+00:00",
   "launches": [
     {
       "mission": "SatNet LEO Group TBD?",
@@ -22,16 +22,6 @@
       "net": "2026-12-14T12:00:00Z"
     },
     {
-      "mission": "Unknown Payload",
-      "rocket": "Kinetica 1",
-      "site": "Haiyang Oriental Spaceport",
-      "country": "China",
-      "date": "Mon Dec 14 2026",
-      "time": "07:15 PM PST",
-      "status": "Go",
-      "net": "2026-12-15T03:15:00Z"
-    },
-    {
       "mission": "Blizzard",
       "rocket": "HASTE",
       "site": "Wallops Flight Facility, Virginia, USA",
@@ -40,6 +30,16 @@
       "time": "09:30 AM PST",
       "status": "Go",
       "net": "2026-12-15T17:30:00Z"
+    },
+    {
+      "mission": "Unknown Payload",
+      "rocket": "Kinetica 1",
+      "site": "Haiyang Oriental Spaceport",
+      "country": "China",
+      "date": "Tue Dec 15 2026",
+      "time": "07:15 PM PST",
+      "status": "Go",
+      "net": "2026-12-16T03:15:00Z"
     },
     {
       "mission": "USSF-491",
