@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-14T02:10:13.645590+00:00",
+  "fetched_at": "2026-12-14T02:16:15.223841+00:00",
   "launches": [
-    {
-      "mission": "USSF-321",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sun Dec 13 2026",
-      "time": "06:10 PM PST",
-      "status": "Go",
-      "net": "2026-12-14T02:10:58Z"
-    },
     {
       "mission": "SatNet LEO Group TBD?",
       "rocket": "Long March 12",
