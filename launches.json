@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-14T12:09:04.395951+00:00",
+  "fetched_at": "2026-12-14T12:15:09.864180+00:00",
   "launches": [
-    {
-      "mission": "BlackSky Gen-3 6",
-      "rocket": "Electron",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "country": "New Zealand",
-      "date": "Mon Dec 14 2026",
-      "time": "04:15 AM PST",
-      "status": "Go",
-      "net": "2026-12-14T12:15:00Z"
-    },
     {
       "mission": "Blizzard",
       "rocket": "HASTE",
