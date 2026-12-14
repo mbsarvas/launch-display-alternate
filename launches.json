@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-14T07:24:51.870624+00:00",
+  "fetched_at": "2026-12-14T07:31:04.501138+00:00",
   "launches": [
-    {
-      "mission": "SatNet LEO Group TBD?",
-      "rocket": "Long March 12",
-      "site": "Wenchang Space Launch Site, People's Republic of China",
-      "country": "China",
-      "date": "Sun Dec 13 2026",
-      "time": "11:25 PM PST",
-      "status": "Go",
-      "net": "2026-12-14T07:25:00Z"
-    },
     {
       "mission": "BlackSky Gen-3 6",
       "rocket": "Electron",
