@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T10:05:39.138603+00:00",
+  "fetched_at": "2026-12-15T10:11:40.894953+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -108,7 +108,7 @@
       "country": "GUF",
       "date": "Wed Dec 23 2026",
       "time": "01:44 AM PST",
-      "status": "TBD",
+      "status": "Go",
       "net": "2026-12-23T09:44:00Z"
     },
     {
