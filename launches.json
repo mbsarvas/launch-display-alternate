@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T19:09:28.842017+00:00",
+  "fetched_at": "2026-12-16T19:15:31.748272+00:00",
   "launches": [
     {
       "mission": "Blizzard",
@@ -17,9 +17,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Wed Dec 16 2026",
-      "time": "06:25 PM PST",
+      "time": "08:16 PM PST",
       "status": "Go",
-      "net": "2026-12-17T02:25:37Z"
+      "net": "2026-12-17T04:16:56Z"
     },
     {
       "mission": "Metop-SG B1",
