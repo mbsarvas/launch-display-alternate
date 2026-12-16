@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-16T17:26:53.615650+00:00",
+  "fetched_at": "2026-12-16T17:32:54.762780+00:00",
   "launches": [
-    {
-      "mission": "Blizzard",
-      "rocket": "HASTE",
-      "site": "Wallops Flight Facility, Virginia, USA",
-      "country": "United States",
-      "date": "Wed Dec 16 2026",
-      "time": "09:30 AM PST",
-      "status": "Hold",
-      "net": "2026-12-16T17:30:00Z"
-    },
     {
       "mission": "USSF-491",
       "rocket": "Falcon 9 Block 5",
