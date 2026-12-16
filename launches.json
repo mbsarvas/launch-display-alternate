@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T00:55:29.957143+00:00",
+  "fetched_at": "2026-12-16T01:01:31.295896+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -92,6 +92,16 @@
       "net": "2026-12-20T23:00:00Z"
     },
     {
+      "mission": "LOXSAT 1",
+      "rocket": "Electron",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "country": "New Zealand",
+      "date": "Sun Dec 20 2026",
+      "time": "05:45 PM PST",
+      "status": "TBD",
+      "net": "2026-12-21T01:45:00Z"
+    },
+    {
       "mission": "Starlink Group 15-19",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -156,16 +166,6 @@
       "rocket": "Gravity-2",
       "site": "Haiyang Oriental Spaceport",
       "country": "China",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
-      "mission": "LOXSAT 1",
-      "rocket": "Electron",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "country": "New Zealand",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
       "status": "TBD",
