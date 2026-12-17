@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T19:00:52.685621+00:00",
+  "fetched_at": "2026-12-17T19:06:54.309505+00:00",
   "launches": [
     {
       "mission": "Metop-SG B1",
@@ -72,6 +72,16 @@
       "net": "2026-12-21T01:45:00Z"
     },
     {
+      "mission": "Unknown Payload",
+      "rocket": "Kuaizhou 11",
+      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "country": "China",
+      "date": "Mon Dec 21 2026",
+      "time": "10:35 AM PST",
+      "status": "Go",
+      "net": "2026-12-21T18:35:00Z"
+    },
+    {
       "mission": "Starlink Group 15-19",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -90,6 +100,16 @@
       "time": "01:44 AM PST",
       "status": "Go",
       "net": "2026-12-23T09:44:25Z"
+    },
+    {
+      "mission": "Unknown Payload",
+      "rocket": "Long March 2C",
+      "site": "Xichang Satellite Launch Center, People's Republic of China",
+      "country": "China",
+      "date": "Thu Dec 24 2026",
+      "time": "06:25 AM PST",
+      "status": "Go",
+      "net": "2026-12-24T14:25:00Z"
     },
     {
       "mission": "Leidos-4",
@@ -156,26 +176,6 @@
       "rocket": "HASTE",
       "site": "Wallops Flight Facility, Virginia, USA",
       "country": "United States",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
-      "mission": "Demo Flight",
-      "rocket": "Hyperbola-3",
-      "site": "Wenchang Space Launch Site, People's Republic of China",
-      "country": "China",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
-      "mission": "Demo Flight",
-      "rocket": "Long March 10A",
-      "site": "Wenchang Space Launch Site, People's Republic of China",
-      "country": "China",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
       "status": "TBD",
