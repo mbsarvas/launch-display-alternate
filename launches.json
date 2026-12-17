@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-17T06:19:10.697456+00:00",
+  "fetched_at": "2026-12-17T06:25:14.980164+00:00",
   "launches": [
-    {
-      "mission": "USSF-491",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Wed Dec 16 2026",
-      "time": "10:19 PM PST",
-      "status": "Go",
-      "net": "2026-12-17T06:19:16Z"
-    },
     {
       "mission": "Metop-SG B1",
       "rocket": "Ariane 62",
