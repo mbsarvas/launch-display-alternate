@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T03:05:48.494736+00:00",
+  "fetched_at": "2026-12-17T03:11:49.312523+00:00",
   "launches": [
     {
       "mission": "USSF-491",
@@ -7,9 +7,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Wed Dec 16 2026",
-      "time": "08:16 PM PST",
+      "time": "10:19 PM PST",
       "status": "Go",
-      "net": "2026-12-17T04:16:56Z"
+      "net": "2026-12-17T06:19:16Z"
     },
     {
       "mission": "Metop-SG B1",
