@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T01:45:30.412413+00:00",
+  "fetched_at": "2026-12-18T01:51:31.518316+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -62,16 +62,6 @@
       "net": "2026-12-21T00:40:00Z"
     },
     {
-      "mission": "LOXSAT 1",
-      "rocket": "Electron",
-      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "country": "New Zealand",
-      "date": "Sun Dec 20 2026",
-      "time": "05:45 PM PST",
-      "status": "Go",
-      "net": "2026-12-21T01:45:00Z"
-    },
-    {
       "mission": "Unknown Payload",
       "rocket": "Kuaizhou 11",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -80,6 +70,16 @@
       "time": "10:35 AM PST",
       "status": "Go",
       "net": "2026-12-21T18:35:00Z"
+    },
+    {
+      "mission": "LOXSAT 1",
+      "rocket": "Electron",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "country": "New Zealand",
+      "date": "Mon Dec 21 2026",
+      "time": "05:45 PM PST",
+      "status": "Go",
+      "net": "2026-12-22T01:45:00Z"
     },
     {
       "mission": "Starlink Group 15-19",
