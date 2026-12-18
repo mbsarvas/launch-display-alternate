@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T14:31:51.570424+00:00",
+  "fetched_at": "2026-12-18T14:37:53.545858+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -172,16 +172,6 @@
       "net": "2026-12-31T00:00:00Z"
     },
     {
-      "mission": "NILA III & SCOPE",
-      "rocket": "Vikram-I",
-      "site": "Sriharikota",
-      "country": "India",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
       "mission": "Flight 2",
       "rocket": "Long March 12A",
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -200,6 +190,16 @@
       "time": "12:50 AM PST",
       "status": "TBD",
       "net": "2027-01-03T08:50:00Z"
+    },
+    {
+      "mission": "IGS Optical Time Diversification 1",
+      "rocket": "H3-30",
+      "site": "Tanegashima",
+      "country": "Japan",
+      "date": "Sun Jan 10 2027",
+      "time": "03:00 PM PST",
+      "status": "Go",
+      "net": "2027-01-10T23:00:00Z"
     }
   ]
 }
