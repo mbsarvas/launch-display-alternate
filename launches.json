@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T14:19:49.080895+00:00",
+  "fetched_at": "2026-12-18T14:25:50.398099+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -10,16 +10,6 @@
       "time": "09:10 AM PST",
       "status": "Go",
       "net": "2026-12-18T17:10:00Z"
-    },
-    {
-      "mission": "Metop-SG B1",
-      "rocket": "Ariane 62",
-      "site": "Guiana Space Centre, French Guiana",
-      "country": "GUF",
-      "date": "Fri Dec 18 2026",
-      "time": "04:37 PM PST",
-      "status": "TBD",
-      "net": "2026-12-19T00:37:05Z"
     },
     {
       "mission": "Amazon Leo (LF-04)",
@@ -156,6 +146,16 @@
       "rocket": "Electron",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "country": "New Zealand",
+      "date": "Wed Dec 30 2026",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-31T00:00:00Z"
+    },
+    {
+      "mission": "Metop-SG B1",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
       "date": "Wed Dec 30 2026",
       "time": "04:00 PM PST",
       "status": "TBD",
