@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T00:14:57.127796+00:00",
+  "fetched_at": "2026-12-18T00:20:58.340933+00:00",
   "launches": [
     {
       "mission": "Metop-SG B1",
@@ -7,9 +7,9 @@
       "site": "Guiana Space Centre, French Guiana",
       "country": "GUF",
       "date": "Thu Dec 17 2026",
-      "time": "04:36 PM PST",
+      "time": "04:37 PM PST",
       "status": "Go",
-      "net": "2026-12-18T00:36:00Z"
+      "net": "2026-12-18T00:37:05Z"
     },
     {
       "mission": "Unknown Payload",
