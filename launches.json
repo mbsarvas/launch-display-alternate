@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-18T17:08:40.741218+00:00",
+  "fetched_at": "2026-12-18T17:14:42.775912+00:00",
   "launches": [
-    {
-      "mission": "Unknown Payload",
-      "rocket": "Long March 6A",
-      "site": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "country": "China",
-      "date": "Fri Dec 18 2026",
-      "time": "09:10 AM PST",
-      "status": "Go",
-      "net": "2026-12-18T17:10:00Z"
-    },
     {
       "mission": "Amazon Leo (LF-04)",
       "rocket": "Falcon 9 Block 5",
