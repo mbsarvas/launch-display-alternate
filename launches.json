@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T22:40:25.193275+00:00",
+  "fetched_at": "2026-12-18T22:46:25.553672+00:00",
   "launches": [
     {
       "mission": "Amazon Leo (LF-04)",
@@ -10,6 +10,16 @@
       "time": "12:53 AM PST",
       "status": "Go",
       "net": "2026-12-19T08:53:00Z"
+    },
+    {
+      "mission": "Metop-SG B1",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Sat Dec 19 2026",
+      "time": "04:36 PM PST",
+      "status": "Go",
+      "net": "2026-12-20T00:36:00Z"
     },
     {
       "mission": "Starlink Group 15-21",
@@ -120,16 +130,6 @@
       "time": "12:00 PM PST",
       "status": "TBD",
       "net": "2026-12-28T20:00:00Z"
-    },
-    {
-      "mission": "Metop-SG B1",
-      "rocket": "Ariane 62",
-      "site": "Guiana Space Centre, French Guiana",
-      "country": "GUF",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
     },
     {
       "mission": "LOXSAT 1",
