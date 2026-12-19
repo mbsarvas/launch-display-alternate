@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T10:21:24.544558+00:00",
+  "fetched_at": "2026-12-19T10:27:25.973851+00:00",
   "launches": [
     {
       "mission": "Amazon Leo (LF-04)",
@@ -97,9 +97,9 @@
       "site": "Jiuquan Satellite Launch Center, People's Republic of China",
       "country": "China",
       "date": "Sat Dec 26 2026",
-      "time": "02:00 AM PST",
-      "status": "TBD",
-      "net": "2026-12-26T10:00:00Z"
+      "time": "03:40 AM PST",
+      "status": "Go",
+      "net": "2026-12-26T11:40:00Z"
     },
     {
       "mission": "Unknown Payload",
