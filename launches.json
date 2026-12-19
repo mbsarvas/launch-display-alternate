@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T17:11:37.960976+00:00",
+  "fetched_at": "2026-12-19T17:17:39.084734+00:00",
   "launches": [
     {
       "mission": "Metop-SG B1",
@@ -180,6 +180,16 @@
       "time": "03:00 PM PST",
       "status": "Go",
       "net": "2027-01-10T23:00:00Z"
+    },
+    {
+      "mission": "Starliner-1",
+      "rocket": "Atlas V N22",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Tue Jan 19 2027",
+      "time": "11:35 AM PST",
+      "status": "TBD",
+      "net": "2027-01-19T19:35:00Z"
     }
   ]
 }
