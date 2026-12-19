@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-19T23:08:20.822590+00:00",
+  "fetched_at": "2026-12-19T23:14:22.261592+00:00",
   "launches": [
-    {
-      "mission": "Metop-SG B1",
-      "rocket": "Ariane 62",
-      "site": "Guiana Space Centre, French Guiana",
-      "country": "GUF",
-      "date": "Sat Dec 19 2026",
-      "time": "04:36 PM PST",
-      "status": "Go",
-      "net": "2026-12-20T00:36:00Z"
-    },
     {
       "mission": "Starlink Group 15-21",
       "rocket": "Falcon 9 Block 5",
@@ -50,6 +40,16 @@
       "time": "10:35 AM PST",
       "status": "Go",
       "net": "2026-12-21T18:35:00Z"
+    },
+    {
+      "mission": "Metop-SG B1",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Mon Dec 21 2026",
+      "time": "04:36 PM PST",
+      "status": "Go",
+      "net": "2026-12-22T00:36:00Z"
     },
     {
       "mission": "LOX'd & Loaded (LOXSAT 1)",
