@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T07:19:58.565805+00:00",
+  "fetched_at": "2026-12-19T07:26:00.395382+00:00",
   "launches": [
     {
       "mission": "Amazon Leo (LF-04)",
@@ -7,9 +7,9 @@
       "site": "Cape Canaveral SFS, FL, USA",
       "country": "United States",
       "date": "Sat Dec 19 2026",
-      "time": "12:53 AM PST",
+      "time": "12:54 AM PST",
       "status": "Go",
-      "net": "2026-12-19T08:53:00Z"
+      "net": "2026-12-19T08:54:00Z"
     },
     {
       "mission": "Metop-SG B1",
