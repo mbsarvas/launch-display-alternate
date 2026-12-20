@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T01:51:03.066860+00:00",
+  "fetched_at": "2026-12-20T01:57:06.313613+00:00",
   "launches": [
     {
       "mission": "Starlink Group 15-21",
@@ -7,9 +7,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sun Dec 20 2026",
-      "time": "12:45 PM PST",
+      "time": "12:59 PM PST",
       "status": "Go",
-      "net": "2026-12-20T20:45:00Z"
+      "net": "2026-12-20T20:59:27Z"
     },
     {
       "mission": "Starlink Group 31-3 (Starship Flight 16)",
