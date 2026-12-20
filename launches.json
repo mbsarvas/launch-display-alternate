@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-20T16:50:13.991643+00:00",
+  "fetched_at": "2026-12-20T16:56:15.323062+00:00",
   "launches": [
-    {
-      "mission": "Starlink Group 15-21",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sun Dec 20 2026",
-      "time": "12:59 PM PST",
-      "status": "Go",
-      "net": "2026-12-20T20:59:29Z"
-    },
     {
       "mission": "Starlink Group 31-3 (Starship Flight 16)",
       "rocket": "Starship",
@@ -72,7 +62,7 @@
       "net": "2026-12-23T09:44:25Z"
     },
     {
-      "mission": "Starlink Group 15-19",
+      "mission": "Starlink Group 15-21",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
@@ -130,6 +120,16 @@
       "time": "12:00 PM PST",
       "status": "TBD",
       "net": "2026-12-28T20:00:00Z"
+    },
+    {
+      "mission": "Starlink Group 15-19",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Tue Dec 29 2026",
+      "time": "04:00 PM PST",
+      "status": "Go",
+      "net": "2026-12-30T00:00:00Z"
     },
     {
       "mission": "BlackSky Gen-3 7",
