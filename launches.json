@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T17:14:18.559603+00:00",
+  "fetched_at": "2026-12-20T17:20:19.560808+00:00",
   "launches": [
     {
       "mission": "Starlink Group 31-3 (Starship Flight 16)",
@@ -126,10 +126,10 @@
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
-      "date": "Tue Dec 29 2026",
-      "time": "04:00 PM PST",
+      "date": "Wed Dec 30 2026",
+      "time": "10:21 AM PST",
       "status": "Go",
-      "net": "2026-12-30T00:00:00Z"
+      "net": "2026-12-30T18:21:00Z"
     },
     {
       "mission": "BlackSky Gen-3 7",
