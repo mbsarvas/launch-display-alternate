@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-21T18:34:53.324853+00:00",
+  "fetched_at": "2026-12-21T18:40:56.313291+00:00",
   "launches": [
-    {
-      "mission": "Unknown Payload",
-      "rocket": "Kuaizhou 11",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "country": "China",
-      "date": "Mon Dec 21 2026",
-      "time": "10:35 AM PST",
-      "status": "Go",
-      "net": "2026-12-21T18:35:00Z"
-    },
     {
       "mission": "Starlink Group 31-3 (Starship Flight 16)",
       "rocket": "Starship",
