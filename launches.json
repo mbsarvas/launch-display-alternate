@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:22:48.801438+00:00",
+  "fetched_at": "2026-12-21T01:28:50.051747+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -36,10 +36,10 @@
       "rocket": "Electron",
       "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "country": "New Zealand",
-      "date": "Mon Dec 21 2026",
+      "date": "Tue Dec 22 2026",
       "time": "05:45 PM PST",
       "status": "Go",
-      "net": "2026-12-22T01:45:00Z"
+      "net": "2026-12-23T01:45:00Z"
     },
     {
       "mission": "IRIDE 1",
