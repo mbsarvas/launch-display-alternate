@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-22T15:43:38.385129+00:00",
+  "fetched_at": "2026-12-22T15:49:39.920079+00:00",
   "launches": [
-    {
-      "mission": "Metop-SG B1",
-      "rocket": "Ariane 62",
-      "site": "Guiana Space Centre, French Guiana",
-      "country": "GUF",
-      "date": "Tue Dec 22 2026",
-      "time": "04:36 PM PST",
-      "status": "Go",
-      "net": "2026-12-23T00:36:00Z"
-    },
     {
       "mission": "LOX'd & Loaded (LOXSAT 1)",
       "rocket": "Electron",
@@ -50,16 +40,6 @@
       "time": "09:15 PM PST",
       "status": "TBD",
       "net": "2026-12-26T05:15:00Z"
-    },
-    {
-      "mission": "IRIDE 1",
-      "rocket": "Vega-C",
-      "site": "Guiana Space Centre, French Guiana",
-      "country": "GUF",
-      "date": "Sat Dec 26 2026",
-      "time": "01:44 AM PST",
-      "status": "TBD",
-      "net": "2026-12-26T09:44:25Z"
     },
     {
       "mission": "Unknown Payload",
@@ -110,6 +90,26 @@
       "time": "10:21 AM PST",
       "status": "Go",
       "net": "2026-12-30T18:21:00Z"
+    },
+    {
+      "mission": "Metop-SG B1",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Wed Dec 30 2026",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-31T00:00:00Z"
+    },
+    {
+      "mission": "IRIDE 1",
+      "rocket": "Vega-C",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Wed Dec 30 2026",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-31T00:00:00Z"
     },
     {
       "mission": "Flight 2",
