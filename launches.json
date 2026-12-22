@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T05:09:43.965367+00:00",
+  "fetched_at": "2026-12-22T05:15:45.392764+00:00",
   "launches": [
     {
       "mission": "Metop-SG B1",
@@ -72,14 +72,14 @@
       "net": "2026-12-26T11:40:00Z"
     },
     {
-      "mission": "Unknown Payload",
+      "mission": "Geely Constellation Group 07?",
       "rocket": "Smart Dragon 3",
       "site": "Haiyang Oriental Spaceport",
       "country": "China",
       "date": "Sat Dec 26 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-27T00:00:00Z"
+      "time": "04:50 PM PST",
+      "status": "Go",
+      "net": "2026-12-27T00:50:00Z"
     },
     {
       "mission": "USSF-494",
