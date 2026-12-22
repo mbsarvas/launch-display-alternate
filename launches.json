@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:44:06.297495+00:00",
+  "fetched_at": "2026-12-22T00:50:09.311952+00:00",
   "launches": [
     {
       "mission": "Metop-SG B1",
@@ -170,6 +170,16 @@
       "time": "04:00 PM PST",
       "status": "TBD",
       "net": "2027-01-29T00:00:00Z"
+    },
+    {
+      "mission": "Maiden Flight",
+      "rocket": "Astra Rocket 4",
+      "site": "Wallops Flight Facility, Virginia, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
     }
   ]
 }
