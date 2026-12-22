@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T21:09:53.715509+00:00",
+  "fetched_at": "2026-12-22T21:15:55.458231+00:00",
   "launches": [
     {
       "mission": "LOX'd & Loaded (LOXSAT 1)",
@@ -175,6 +175,16 @@
       "mission": "Maiden Flight",
       "rocket": "Astra Rocket 4",
       "site": "Wallops Flight Facility, Virginia, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "SDA Tranche 2 Transport Layer F",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sat Jan 30 2027",
       "time": "04:00 PM PST",
