@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T14:21:41.764130+00:00",
+  "fetched_at": "2026-12-23T14:27:43.317911+00:00",
   "launches": [
     {
       "mission": "Starlink Group 15-21",
@@ -80,6 +80,16 @@
       "time": "10:21 AM PST",
       "status": "Go",
       "net": "2026-12-30T18:21:00Z"
+    },
+    {
+      "mission": "Kosmos (EKS 7/Tundra 7?)",
+      "rocket": "Soyuz 2.1b/Fregat",
+      "site": "Plesetsk Cosmodrome, Russian Federation",
+      "country": "Russia",
+      "date": "Wed Dec 30 2026",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2026-12-31T00:00:00Z"
     },
     {
       "mission": "IRIDE 1",
