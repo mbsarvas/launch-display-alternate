@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-23T23:06:19.552013+00:00",
+  "fetched_at": "2026-12-23T23:12:21.537642+00:00",
   "launches": [
-    {
-      "mission": "Starlink Group 15-21",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Wed Dec 23 2026",
-      "time": "03:08 PM PST",
-      "status": "Go",
-      "net": "2026-12-23T23:08:47Z"
-    },
     {
       "mission": "Unknown Payload",
       "rocket": "Long March 2C",
