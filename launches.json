@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T14:27:43.317911+00:00",
+  "fetched_at": "2026-12-23T14:33:44.920158+00:00",
   "launches": [
     {
       "mission": "Starlink Group 15-21",
@@ -62,16 +62,6 @@
       "net": "2026-12-28T01:48:00Z"
     },
     {
-      "mission": "SatNet LEO Group TBD?",
-      "rocket": "Long March 12",
-      "site": "Wenchang Space Launch Site, People's Republic of China",
-      "country": "China",
-      "date": "Mon Dec 28 2026",
-      "time": "12:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-28T20:00:00Z"
-    },
-    {
       "mission": "Starlink Group 15-19",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -102,16 +92,6 @@
       "net": "2026-12-31T00:00:00Z"
     },
     {
-      "mission": "Flight 2",
-      "rocket": "Long March 12A",
-      "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "country": "China",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
-    },
-    {
       "mission": "NROL-195",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
@@ -130,6 +110,16 @@
       "time": "03:00 PM PST",
       "status": "Go",
       "net": "2027-01-10T23:00:00Z"
+    },
+    {
+      "mission": "SatNet LEO Group TBD?",
+      "rocket": "Long March 12",
+      "site": "Wenchang Space Launch Site, People's Republic of China",
+      "country": "China",
+      "date": "Sat Jan 16 2027",
+      "time": "06:00 AM PST",
+      "status": "TBD",
+      "net": "2027-01-16T14:00:00Z"
     },
     {
       "mission": "Starliner-1",
@@ -185,6 +175,16 @@
       "mission": "SDA Tranche 2 Transport Layer F",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "SDA Tranche 2 Transport Layer C",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Cape Canaveral SFS, FL, USA",
       "country": "United States",
       "date": "Sat Jan 30 2027",
       "time": "04:00 PM PST",
