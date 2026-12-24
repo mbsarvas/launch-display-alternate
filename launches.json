@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T17:54:42.338629+00:00",
+  "fetched_at": "2026-12-24T18:00:56.496173+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -62,16 +62,6 @@
       "net": "2026-12-30T01:20:00Z"
     },
     {
-      "mission": "Starlink Group 15-19",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Wed Dec 30 2026",
-      "time": "10:21 AM PST",
-      "status": "Go",
-      "net": "2026-12-30T18:21:00Z"
-    },
-    {
       "mission": "Kosmos (EKS 7/Tundra 7?)",
       "rocket": "Soyuz 2.1b/Fregat",
       "site": "Plesetsk Cosmodrome, Russian Federation",
@@ -80,6 +70,16 @@
       "time": "04:00 PM PST",
       "status": "TBD",
       "net": "2026-12-31T00:00:00Z"
+    },
+    {
+      "mission": "Starlink Group 15-19",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Jan 02 2027",
+      "time": "09:38 AM PST",
+      "status": "Go",
+      "net": "2027-01-02T17:38:00Z"
     },
     {
       "mission": "NROL-195",
