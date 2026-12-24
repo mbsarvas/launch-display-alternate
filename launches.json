@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T19:01:14.727588+00:00",
+  "fetched_at": "2026-12-24T19:07:15.935744+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -80,16 +80,6 @@
       "time": "09:38 AM PST",
       "status": "Go",
       "net": "2027-01-02T17:38:00Z"
-    },
-    {
-      "mission": "NROL-195",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sun Jan 03 2027",
-      "time": "12:50 AM PST",
-      "status": "TBD",
-      "net": "2027-01-03T08:50:00Z"
     },
     {
       "mission": "IGS Optical Time Diversification 1",
@@ -175,6 +165,16 @@
       "mission": "SDA Tranche 2 Transport Layer C",
       "rocket": "Falcon 9 Block 5",
       "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "NROL-195",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sat Jan 30 2027",
       "time": "04:00 PM PST",
