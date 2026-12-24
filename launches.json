@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T16:48:02.982841+00:00",
+  "fetched_at": "2026-12-24T16:54:05.548709+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -42,16 +42,6 @@
       "net": "2026-12-27T00:50:00Z"
     },
     {
-      "mission": "USSF-494",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sun Dec 27 2026",
-      "time": "05:48 PM PST",
-      "status": "Go",
-      "net": "2026-12-28T01:48:00Z"
-    },
-    {
       "mission": "IRIDE 1",
       "rocket": "Vega-C",
       "site": "Guiana Space Centre, French Guiana",
@@ -60,6 +50,16 @@
       "time": "01:44 AM PST",
       "status": "Go",
       "net": "2026-12-28T09:44:25Z"
+    },
+    {
+      "mission": "USSF-494",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Tue Dec 29 2026",
+      "time": "05:20 PM PST",
+      "status": "Go",
+      "net": "2026-12-30T01:20:00Z"
     },
     {
       "mission": "Starlink Group 15-19",
