@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-24T14:23:00.037043+00:00",
+  "fetched_at": "2026-12-24T14:29:01.234310+00:00",
   "launches": [
-    {
-      "mission": "Unknown Payload",
-      "rocket": "Long March 2C",
-      "site": "Xichang Satellite Launch Center, People's Republic of China",
-      "country": "China",
-      "date": "Thu Dec 24 2026",
-      "time": "06:25 AM PST",
-      "status": "Go",
-      "net": "2026-12-24T14:25:00Z"
-    },
     {
       "mission": "Unknown Payload",
       "rocket": "Long March 4B",
