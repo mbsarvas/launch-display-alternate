@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T19:07:25.798077+00:00",
+  "fetched_at": "2026-12-26T19:13:27.522317+00:00",
   "launches": [
     {
       "mission": "Starlink Group 15-21",
@@ -7,9 +7,9 @@
       "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sat Dec 26 2026",
-      "time": "12:07 PM PST",
+      "time": "01:14 PM PST",
       "status": "Go",
-      "net": "2026-12-26T20:07:45Z"
+      "net": "2026-12-26T21:14:27Z"
     },
     {
       "mission": "Geely Constellation Group 07?",
