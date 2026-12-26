@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T11:23:38.939202+00:00",
+  "fetched_at": "2026-12-26T11:29:39.287407+00:00",
   "launches": [
     {
       "mission": "Unknown Payload",
@@ -60,16 +60,6 @@
       "time": "05:20 PM PST",
       "status": "Go",
       "net": "2026-12-30T01:20:00Z"
-    },
-    {
-      "mission": "Kosmos (EKS 7/Tundra 7?)",
-      "rocket": "Soyuz 2.1b/Fregat",
-      "site": "Plesetsk Cosmodrome, Russian Federation",
-      "country": "Russia",
-      "date": "Wed Dec 30 2026",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2026-12-31T00:00:00Z"
     },
     {
       "mission": "Starlink Group 15-19",
