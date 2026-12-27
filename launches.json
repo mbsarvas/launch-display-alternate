@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-27T00:44:43.349925+00:00",
+  "fetched_at": "2026-12-27T00:50:44.560260+00:00",
   "launches": [
-    {
-      "mission": "Geely Constellation Group 07?",
-      "rocket": "Smart Dragon 3",
-      "site": "Haiyang Oriental Spaceport",
-      "country": "China",
-      "date": "Sat Dec 26 2026",
-      "time": "04:50 PM PST",
-      "status": "Go",
-      "net": "2026-12-27T00:50:00Z"
-    },
     {
       "mission": "BlackSky Gen-3 7",
       "rocket": "Electron",
