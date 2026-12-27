@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T11:35:25.026433+00:00",
+  "fetched_at": "2026-12-27T11:41:26.585772+00:00",
   "launches": [
     {
       "mission": "BlackSky Gen-3 7",
@@ -170,6 +170,16 @@
       "time": "07:30 PM PST",
       "status": "Go",
       "net": "2027-02-01T03:30:00Z"
+    },
+    {
+      "mission": "QuickSounder",
+      "rocket": "Firefly Alpha Block 2",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sun Feb 14 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-02-15T00:00:00Z"
     }
   ]
 }
