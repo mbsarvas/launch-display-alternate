@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T00:45:51.019085+00:00",
+  "fetched_at": "2026-12-28T00:51:52.802675+00:00",
   "launches": [
     {
       "mission": "IRIDE 1",
@@ -180,6 +180,16 @@
       "time": "10:50 PM PST",
       "status": "Go",
       "net": "2027-02-27T06:50:00Z"
+    },
+    {
+      "mission": "Galileo L15 (FOC FM28 & FM31)",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Sat Feb 27 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-02-28T00:00:00Z"
     }
   ]
 }
