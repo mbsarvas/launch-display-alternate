@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-28T09:42:57.370334+00:00",
+  "fetched_at": "2026-12-28T09:48:58.346388+00:00",
   "launches": [
-    {
-      "mission": "IRIDE 1",
-      "rocket": "Vega-C",
-      "site": "Guiana Space Centre, French Guiana",
-      "country": "GUF",
-      "date": "Mon Dec 28 2026",
-      "time": "01:44 AM PST",
-      "status": "Go",
-      "net": "2026-12-28T09:44:25Z"
-    },
     {
       "mission": "USSF-494",
       "rocket": "Falcon 9 Block 5",
