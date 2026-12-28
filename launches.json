@@ -1,4 +1,195 @@
 {
-  "fetched_at": "2026-12-28T08:30:41.522966+00:00",
-  "launches": []
+  "fetched_at": "2026-12-28T08:36:41.940470+00:00",
+  "launches": [
+    {
+      "mission": "IRIDE 1",
+      "rocket": "Vega-C",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Mon Dec 28 2026",
+      "time": "01:44 AM PST",
+      "status": "Go",
+      "net": "2026-12-28T09:44:25Z"
+    },
+    {
+      "mission": "USSF-494",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Tue Dec 29 2026",
+      "time": "05:20 PM PST",
+      "status": "Go",
+      "net": "2026-12-30T01:20:00Z"
+    },
+    {
+      "mission": "Starlink Group 15-19",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Jan 02 2027",
+      "time": "09:38 AM PST",
+      "status": "Go",
+      "net": "2027-01-02T17:38:00Z"
+    },
+    {
+      "mission": "IGS Optical Time Diversification 1",
+      "rocket": "H3-30",
+      "site": "Tanegashima",
+      "country": "Japan",
+      "date": "Sun Jan 10 2027",
+      "time": "03:00 PM PST",
+      "status": "Go",
+      "net": "2027-01-10T23:00:00Z"
+    },
+    {
+      "mission": "SatNet LEO Group TBD?",
+      "rocket": "Long March 12",
+      "site": "Wenchang Space Launch Site, People's Republic of China",
+      "country": "China",
+      "date": "Sat Jan 16 2027",
+      "time": "06:00 AM PST",
+      "status": "TBD",
+      "net": "2027-01-16T14:00:00Z"
+    },
+    {
+      "mission": "Starliner-1",
+      "rocket": "Atlas V N22",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Tue Jan 19 2027",
+      "time": "11:35 AM PST",
+      "status": "TBD",
+      "net": "2027-01-19T19:35:00Z"
+    },
+    {
+      "mission": "JSDF SDA Demonstration satellite",
+      "rocket": "KAIROS",
+      "site": "Spaceport Kii, Japan",
+      "country": "Japan",
+      "date": "Thu Jan 21 2027",
+      "time": "10:00 PM PST",
+      "status": "Go",
+      "net": "2027-01-22T06:00:00Z"
+    },
+    {
+      "mission": "Aspera",
+      "rocket": "Electron",
+      "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "country": "New Zealand",
+      "date": "Thu Jan 28 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-29T00:00:00Z"
+    },
+    {
+      "mission": "Metop-SG B1",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "Maiden Flight",
+      "rocket": "Astra Rocket 4",
+      "site": "Wallops Flight Facility, Virginia, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "NROL-195",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "Amazon Leo (LF-06)",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "Amazon Leo (LF-05)",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "AayulSAT-1A & others",
+      "rocket": "SSLV",
+      "site": "Sriharikota",
+      "country": "India",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "Starlink Group 30-1 (Starship Flight 17)",
+      "rocket": "Starship",
+      "site": "Kennedy SC",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "Demo Flight",
+      "rocket": "Epsilon S",
+      "site": "Uchinoura",
+      "country": "Japan",
+      "date": "Sun Jan 31 2027",
+      "time": "07:30 PM PST",
+      "status": "Go",
+      "net": "2027-02-01T03:30:00Z"
+    },
+    {
+      "mission": "QuickSounder",
+      "rocket": "Firefly Alpha Block 2",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sun Feb 14 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-02-15T00:00:00Z"
+    },
+    {
+      "mission": "JSDF SDA satellite",
+      "rocket": "H3-22",
+      "site": "Tanegashima",
+      "country": "Japan",
+      "date": "Fri Feb 26 2027",
+      "time": "10:50 PM PST",
+      "status": "Go",
+      "net": "2027-02-27T06:50:00Z"
+    },
+    {
+      "mission": "Galileo L15 (FOC FM28 & FM31)",
+      "rocket": "Ariane 62",
+      "site": "Guiana Space Centre, French Guiana",
+      "country": "GUF",
+      "date": "Sat Feb 27 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-02-28T00:00:00Z"
+    }
+  ]
 }
