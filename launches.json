@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T13:50:12.044125+00:00",
+  "fetched_at": "2026-12-28T13:56:14.146255+00:00",
   "launches": [
     {
       "mission": "USSF-494",
@@ -176,6 +176,16 @@
       "rocket": "Ariane 62",
       "site": "Guiana Space Centre, French Guiana",
       "country": "GUF",
+      "date": "Sat Feb 27 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-02-28T00:00:00Z"
+    },
+    {
+      "mission": "Transporter 19 (Dedicated SSO Rideshare)",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
       "date": "Sat Feb 27 2027",
       "time": "04:00 PM PST",
       "status": "TBD",
