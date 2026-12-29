@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T19:34:48.019485+00:00",
+  "fetched_at": "2026-12-29T19:40:48.461011+00:00",
   "launches": [
     {
       "mission": "USSF-494",
@@ -48,7 +48,7 @@
       "country": "United States",
       "date": "Tue Jan 19 2027",
       "time": "11:35 AM PST",
-      "status": "TBD",
+      "status": "Go",
       "net": "2027-01-19T19:35:00Z"
     },
     {
