@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T09:43:58.555529+00:00",
+  "fetched_at": "2026-12-29T09:49:59.592695+00:00",
   "launches": [
     {
       "mission": "USSF-494",
@@ -185,6 +185,16 @@
       "mission": "Transporter 19 (Dedicated SSO Rideshare)",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Feb 27 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-02-28T00:00:00Z"
+    },
+    {
+      "mission": "SICRAL 3A",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Cape Canaveral SFS, FL, USA",
       "country": "United States",
       "date": "Sat Feb 27 2027",
       "time": "04:00 PM PST",
