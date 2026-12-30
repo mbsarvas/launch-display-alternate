@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T15:21:20.208956+00:00",
+  "fetched_at": "2026-12-30T15:27:21.606820+00:00",
   "launches": [
     {
       "mission": "USSF-494",
@@ -20,6 +20,16 @@
       "time": "03:49 PM PST",
       "status": "TBD",
       "net": "2027-01-07T23:49:00Z"
+    },
+    {
+      "mission": "USSF-xxx (\"R-10\")",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Sat Jan 09 2027",
+      "time": "06:45 PM PST",
+      "status": "TBD",
+      "net": "2027-01-10T02:45:00Z"
     },
     {
       "mission": "IGS Optical Time Diversification 1",
@@ -186,16 +196,6 @@
       "rocket": "Ariane 62",
       "site": "Guiana Space Centre, French Guiana",
       "country": "GUF",
-      "date": "Sat Feb 27 2027",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2027-02-28T00:00:00Z"
-    },
-    {
-      "mission": "Transporter 19 (Dedicated SSO Rideshare)",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
       "date": "Sat Feb 27 2027",
       "time": "04:00 PM PST",
       "status": "TBD",
