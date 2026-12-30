@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T15:15:18.603806+00:00",
+  "fetched_at": "2026-12-30T15:21:20.208956+00:00",
   "launches": [
     {
       "mission": "USSF-494",
@@ -10,6 +10,16 @@
       "time": "04:11 PM PST",
       "status": "Go",
       "net": "2027-01-04T00:11:00Z"
+    },
+    {
+      "mission": "Amazon Leo (LF-05)",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Thu Jan 07 2027",
+      "time": "03:49 PM PST",
+      "status": "TBD",
+      "net": "2027-01-07T23:49:00Z"
     },
     {
       "mission": "IGS Optical Time Diversification 1",
@@ -115,16 +125,6 @@
       "mission": "Starlink Group 15-19",
       "rocket": "Falcon 9 Block 5",
       "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sat Jan 30 2027",
-      "time": "04:00 PM PST",
-      "status": "TBD",
-      "net": "2027-01-31T00:00:00Z"
-    },
-    {
-      "mission": "Amazon Leo (LF-05)",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Cape Canaveral SFS, FL, USA",
       "country": "United States",
       "date": "Sat Jan 30 2027",
       "time": "04:00 PM PST",
