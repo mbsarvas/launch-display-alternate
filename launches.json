@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-30T06:55:25.787618+00:00",
+  "fetched_at": "2026-12-30T07:01:27.255947+00:00",
   "launches": [
-    {
-      "mission": "Starlink Group 15-19",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sat Jan 02 2027",
-      "time": "09:38 AM PST",
-      "status": "Go",
-      "net": "2027-01-02T17:38:00Z"
-    },
     {
       "mission": "USSF-494",
       "rocket": "Falcon 9 Block 5",
@@ -115,6 +105,16 @@
       "mission": "Amazon Leo (LF-06)",
       "rocket": "Falcon 9 Block 5",
       "site": "Cape Canaveral SFS, FL, USA",
+      "country": "United States",
+      "date": "Sat Jan 30 2027",
+      "time": "04:00 PM PST",
+      "status": "TBD",
+      "net": "2027-01-31T00:00:00Z"
+    },
+    {
+      "mission": "Starlink Group 15-19",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
       "country": "United States",
       "date": "Sat Jan 30 2027",
       "time": "04:00 PM PST",
