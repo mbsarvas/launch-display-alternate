@@ -1,16 +1,6 @@
 {
-  "fetched_at": "2026-12-30T20:28:34.385586+00:00",
+  "fetched_at": "2026-12-30T20:34:35.698423+00:00",
   "launches": [
-    {
-      "mission": "USSF-494",
-      "rocket": "Falcon 9 Block 5",
-      "site": "Vandenberg SFB, CA, USA",
-      "country": "United States",
-      "date": "Sun Jan 03 2027",
-      "time": "04:11 PM PST",
-      "status": "Go",
-      "net": "2027-01-04T00:11:00Z"
-    },
     {
       "mission": "Amazon Leo (LF-05)",
       "rocket": "Falcon 9 Block 5",
@@ -20,6 +10,16 @@
       "time": "03:49 PM PST",
       "status": "TBD",
       "net": "2027-01-07T23:49:00Z"
+    },
+    {
+      "mission": "USSF-494",
+      "rocket": "Falcon 9 Block 5",
+      "site": "Vandenberg SFB, CA, USA",
+      "country": "United States",
+      "date": "Fri Jan 08 2027",
+      "time": "03:02 PM PST",
+      "status": "Go",
+      "net": "2027-01-08T23:02:00Z"
     },
     {
       "mission": "USSF-xxx (\"R-10\")",
